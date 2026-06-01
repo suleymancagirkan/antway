@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251922478285",
+    "project_id": "antway-790d8",
+    "storage_bucket": "antway-790d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251922478285:android:e2e5be8913d4e40fbfe584",
+        "android_client_info": {
+          "package_name": "app.karinca.antway"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArQTrQz8_Ke9yozK-9coRHfPRbtS56s4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
